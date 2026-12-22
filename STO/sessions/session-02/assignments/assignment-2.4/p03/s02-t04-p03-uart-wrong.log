@@ -1,4 +1,4 @@
-source=LOOPBACK rx_baud=19200 position=OFF
+source=LOOPBACK rx_baud=57600 position=OFF
 status=WAITING bytes=0 ok=0 fail=0 junk=0
 CHECKSUM_FAIL chars=19 junk=19
 status=STALE bytes=27 ok=0 fail=1 junk=26
