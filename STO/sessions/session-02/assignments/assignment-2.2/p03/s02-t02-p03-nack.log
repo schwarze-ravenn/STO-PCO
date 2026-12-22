@@ -1,0 +1,24 @@
+SCAN: seven-bit addresses
+ACK 0x23
+ms,address,raw,lux,ldr_mV,index_pct,status
+264,0x5C,nan,nan,1486,63.1,NACK
+504,0x5C,nan,nan,1462,61.8,NACK
+744,0x5C,nan,nan,1395,58.1,NACK
+984,0x5C,nan,nan,1274,51.3,NACK
+1224,0x5C,nan,nan,1188,46.6,NACK
+1464,0x5C,nan,nan,1164,45.2,NACK
+1704,0x5C,nan,nan,1159,44.9,NACK
+1944,0x5C,nan,nan,1161,45.1,NACK
+2184,0x5C,nan,nan,1157,44.8,NACK
+2424,0x5C,nan,nan,1148,44.3,NACK
+2664,0x5C,nan,nan,1022,37.3,NACK
+2904,0x5C,nan,nan,918,31.6,NACK
+3144,0x5C,nan,nan,864,28.6,NACK
+3384,0x5C,nan,nan,859,28.3,NACK
+3624,0x5C,nan,nan,861,28.4,NACK
+3864,0x5C,nan,nan,855,28.1,NACK
+4584,0x5C,nan,nan,974,34.7,NACK
+4824,0x5C,nan,nan,1095,41.4,NACK
+5064,0x5C,nan,nan,1138,43.8,NACK
+5304,0x5C,nan,nan,1142,44.0,NACK
+5544,0x5C,nan,nan,1139,43.8,NACK
