@@ -1,0 +1,17 @@
+source=LOOPBACK rx_baud=19200 position=OFF
+status=WAITING bytes=0 ok=0 fail=0 junk=0
+CHECKSUM_FAIL chars=19 junk=19
+status=STALE bytes=27 ok=0 fail=1 junk=26
+CHECKSUM_FAIL chars=14 junk=40
+CHECKSUM_FAIL chars=23 junk=63
+status=STALE bytes=69 ok=0 fail=3 junk=66
+CHECKSUM_FAIL chars=11 junk=77
+status=STALE bytes=88 ok=0 fail=4 junk=84
+CHECKSUM_FAIL chars=17 junk=105
+CHECKSUM_FAIL chars=9 junk=114
+status=STALE bytes=119 ok=0 fail=6 junk=113
+CHECKSUM_FAIL chars=21 junk=140
+status=STALE bytes=146 ok=0 fail=7 junk=139
+CHECKSUM_FAIL chars=16 junk=162
+status=STALE bytes=173 ok=0 fail=8 junk=165
+status=STALE bytes=173 ok=0 fail=8 junk=165

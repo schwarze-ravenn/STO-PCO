@@ -1,0 +1,58 @@
+source=LOOPBACK rx_baud=9600 position=OFF
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=2680 ok=67 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=2760 ok=69 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=2840 ok=71 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=2920 ok=73 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=3000 ok=75 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=3080 ok=77 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=3160 ok=79 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=3240 ok=81 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=3320 ok=83 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=3400 ok=85 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=3480 ok=87 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=3560 ok=89 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=3640 ok=91 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=3720 ok=93 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=3800 ok=95 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=3880 ok=97 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=3960 ok=99 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=4040 ok=101 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
+status=RECENT bytes=4120 ok=103 fail=0 junk=0
+CHECKSUM_OK type=GPRMC chars=40 junk=0
